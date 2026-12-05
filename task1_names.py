@@ -5,3 +5,7 @@ def sum_positive(numbers):
         if n > 0:
             total = total + n
     return total
+
+# Пример использования: 
+# Code: sum_positive([2, 7, -1, 0, 9])
+# Output: 18
